@@ -1,0 +1,1 @@
+(()=>{const c=window.PORTFOLIO_CONFIG||{};const ok=window.supabase&&c.SUPABASE_URL&&!c.SUPABASE_URL.startsWith("YOUR_")&&c.SUPABASE_ANON_KEY&&!c.SUPABASE_ANON_KEY.startsWith("YOUR_");window.sb=ok?window.supabase.createClient(c.SUPABASE_URL,c.SUPABASE_ANON_KEY):null})();
